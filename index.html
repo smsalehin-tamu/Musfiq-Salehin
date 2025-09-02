@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SK Musfiq Us Salehin, Ph.D. — Climate‑Smart Agriculture & GHG Research</title>
+  <meta name="description" content="Postdoctoral Research Associate at Texas A&M AgriLife Research. Measures and models agricultural greenhouse gas emissions to enable climate‑smart cropping systems." />
+  <meta name="author" content="SK Musfiq Us Salehin" />
+  <meta property="og:title" content="SK Musfiq Us Salehin, Ph.D." />
+  <meta property="og:description" content="Postdoctoral Research Associate at Texas A&M AgriLife Research. Greenhouse gas emissions, carbon & nitrogen dynamics, remote sensing and modeling." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta name="theme-color" content="#111827" />
+
+  <style>
+    :root{--bg:#0b0f19;--panel:#111827;--text:#e5e7eb;--muted:#94a3b8;--brand:#60a5fa;--accent:#34d399;--ring:rgba(96,165,250,.5);}
+    @media (prefers-color-scheme: light){:root{--bg:#ffffff;--panel:#f8fafc;--text:#0f172a;--muted:#475569;}}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,"Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji"}
+    a{color:inherit}
+    .container{max-width:1000px;margin:0 auto;padding:0 20px}
+    .skip{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+    .skip:focus{left:16px;top:16px;width:auto;height:auto;background:var(--panel);color:var(--text);padding:8px 12px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+    header{position:sticky;top:0;z-index:50;background:linear-gradient(180deg, rgba(0,0,0,.5), rgba(0,0,0,0));backdrop-filter:saturate(1.3) blur(8px)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+    .nav a.logo{font-weight:700;letter-spacing:.3px}
+    .nav .links{display:flex;gap:18px}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid rgba(255,255,255,.06);text-decoration:none}
+    .btn:hover{transform:translateY(-1px)}
+    .btn:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,.16)}
+
+    .hero{padding:72px 0 36px}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+    .tag{display:inline-block;background:rgba(96,165,250,.12);color:var(--brand);border:1px solid rgba(96,165,250,.25);padding:6px 10px;border-radius:999px;font-size:14px}
+    h1{font-size:42px;line-height:1.1;margin:14px 0 10px}
+    p.lead{font-size:18px;color:var(--muted);margin:0 0 18px}
+    .meta{display:flex;gap:12px;flex-wrap:wrap}
+
+    .card{background:var(--panel);border:1px solid rgba(255,255,255,.06);border-radius:18px;padding:18px}
+    .grid{display:grid;gap:18px}
+
+    section{padding:36px 0}
+    section h2{font-size:24px;margin:0 0 12px}
+    .projects{grid-template-columns:repeat(12, 1fr)}
+    .project{grid-column:span 12}
+    @media (min-width: 780px){.project{grid-column:span 6}}
+    .project h3{margin:8px 0 6px}
+    .project p{color:var(--muted);margin-top:0}
+    .project .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .chip{font-size:12px;padding:4px 8px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+
+    .twocol{display:grid;gap:18px}
+    @media (min-width: 860px){.twocol{grid-template-columns: 1fr 1fr}}
+
+    .timeline{display:grid;gap:12px}
+    .item{display:grid;gap:6px}
+    .item time{font-size:12px;color:var(--muted)}
+
+    .list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+    .list li a{display:flex;justify-content:space-between;gap:16px;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.06)}
+    .list li a span{color:var(--muted)}
+
+    footer{padding:36px 0;border-top:1px solid rgba(255,255,255,.06);color:var(--muted)}
+
+    .avatar{width:100%;max-width:220px;border-radius:16px;display:block}
+    .hero-photo{position:relative;border-radius:18px;overflow:hidden}
+    .hero-photo img{display:block;width:100%;height:auto}
+
+    .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+    .switch{display:inline-flex;align-items:center;gap:8px}
+    .switch input{appearance:none;width:40px;height:24px;border-radius:999px;background:rgba(255,255,255,.2);position:relative;outline:none;border:1px solid rgba(255,255,255,.22)}
+    .switch input:checked{background:rgba(52,211,153,.35)}
+    .switch input::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:999px;background:#fff;transition:transform .2s ease}
+    .switch input:checked::after{transform:translateX(16px)}
+    .switch label{font-size:14px;color:var(--muted)}
+
+    pre{background:#0a0f1a;border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:14px;overflow:auto}
+    code{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}
+
+    form{display:grid;gap:10px}
+    input, textarea{width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.12);background:transparent;color:var(--text)}
+    input:focus-visible, textarea:focus-visible{outline:3px solid var(--ring);outline-offset:2px}
+    textarea{min-height:120px}
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+  <header>
+    <div class="container nav" role="navigation" aria-label="Primary">
+      <a class="logo" href="#">SK Musfiq Us Salehin</a>
+      <nav class="links">
+        <a class="btn ghost" href="#projects">Research</a>
+        <a class="btn ghost" href="#writing">Publications</a>
+        <a class="btn" href="#contact">Contact</a>
+        <div class="switch" title="Toggle theme">
+          <label for="theme-toggle">Theme</label>
+          <input id="theme-toggle" type="checkbox" aria-label="Toggle theme" />
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <span class="tag">Postdoctoral Research Associate · Texas A&M AgriLife Research</span>
+          <h1>I’m <strong>SK Musfiq Us Salehin, Ph.D.</strong> — I study and model agricultural greenhouse gas emissions to help build climate‑smart, productive cropping systems.</h1>
+          <p class="lead">I combine eddy covariance & chamber measurements with remote sensing, machine learning, and process‑based models to understand carbon and nitrogen dynamics across diverse agroecosystems in Texas.</p>
+          <div class="meta">
+            <a class="btn" href="#projects">See featured work</a>
+            <a class="btn ghost" href="CV_SS.pdf">Download CV (PDF)</a>
+            <a class="btn ghost" href="mailto:smsalehin@tamu.edu">Email</a>
+          </div>
+        </div>
+        <div class="hero-photo card">
+          <img src="assets/profile.jpg" alt="Portrait of SK Musfiq Us Salehin" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Featured Research</h2>
+      <div class="grid projects">
+        <article class="card project">
+          <img class="avatar" src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200&auto=format&fit=crop" alt="UAV multispectral sensing" loading="lazy" />
+          <h3><a href="https://doi.org/10.3390/rs17081471" target="_blank" rel="noopener">Estimating cover‑crop biomass with UAV multispectral sensors →</a></h3>
+          <p>Validated remote‑sensing methods to estimate biomass in organic cotton systems. Demonstrates practical pathways to monitor ecosystem services at field scale.</p>
+          <div class="tags">
+            <span class="chip">UAV</span><span class="chip">Multispectral</span><span class="chip">Remote Sensing</span>
+          </div>
+        </article>
+        <article class="card project">
+          <img class="avatar" src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=1200&auto=format&fit=crop" alt="Soil incubation study" loading="lazy" />
+          <h3><a href="https://doi.org/10.1002/saj2.70008" target="_blank" rel="noopener">Biochar, residues & manure interactions during decomposition →</a></h3>
+          <p>60‑day soil incubations quantify CO₂ & N₂O responses to biochar and organic amendments—informing low‑emission nutrient strategies.</p>
+          <div class="tags">
+            <span class="chip">Biochar</span><span class="chip">Incubation</span><span class="chip">GHG</span>
+          </div>
+        </article>
+        <article class="card project">
+          <img class="avatar" src="https://images.unsplash.com/photo-1461354464878-ad92f492a5a0?q=80&w=1200&auto=format&fit=crop" alt="Organic cotton field" loading="lazy" />
+          <h3><a href="https://doi.org/10.1002/agj2.21735" target="_blank" rel="noopener">Cover crops in organic cotton: GHG & microclimate →</a></h3>
+          <p>Field measurements reveal how cover‑crop strategies shape microclimate and emissions in organic cotton systems.</p>
+          <div class="tags">
+            <span class="chip">Cover Crops</span><span class="chip">Organic Cotton</span><span class="chip">Field Trials</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="twocol">
+        <div class="card">
+          <h2>About</h2>
+          <p>Based in College Station, Texas, I work with growers and interdisciplinary teams to co‑design climate‑smart practices and quantify their impacts on productivity and the environment.</p>
+          <pre><code>// Focus areas
+- Field flux measurements (eddy covariance, chambers)
+- Remote sensing & GIS (UAV, satellite)
+- Process‑based modeling (DSSAT, DayCent, APEX‑CUTE)
+- Data science (Python/R), machine learning
+- Climate‑smart systems: cotton, sorghum, rice, corn</code></pre>
+        </div>
+        <div class="card">
+          <h2>Skills</h2>
+          <ul class="list">
+            <li><a href="#"><strong>Measurements</strong> <span>GHG fluxes, soil C & N, microclimate</span></a></li>
+            <li><a href="#"><strong>Modeling</strong> <span>DSSAT · DayCent · APEX‑CUTE</span></a></li>
+            <li><a href="#"><strong>Remote Sensing</strong> <span>UAV multispectral, satellite EO</span></a></li>
+            <li><a href="#"><strong>Data Science</strong> <span>Python, R, SQL</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="writing">
+      <div class="twocol">
+        <div class="card">
+          <h2>Experience</h2>
+          <div class="timeline">
+            <div class="item">
+              <time>2024 — Present</time>
+              <div><strong>Postdoctoral Research Associate</strong> · Texas A&M AgriLife Research</div>
+              <div class="muted">Lead field and modeling work on carbon & nitrogen dynamics; collaborate with growers across Texas.</div>
+            </div>
+            <div class="item">
+              <time>2020 — 2023</time>
+              <div><strong>Graduate Research Assistant</strong> · Texas A&M University</div>
+              <div class="muted">Organic cotton systems: cover crops, tillage, biochar; UAV‑based biomass modeling.</div>
+            </div>
+            <div class="item">
+              <time>2018 — 2020</time>
+              <div><strong>Graduate Research Assistant</strong> · New Mexico State University</div>
+              <div class="muted">Soil health and GHG emissions in semi‑arid drylands; sorghum & corn systems.</div>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <h2>Selected Publications</h2>
+          <ul class="list">
+            <li><a href="https://doi.org/10.3390/rs17081471" target="_blank" rel="noopener"><span>Cover‑crop biomass estimation with UAV multispectral sensors (Remote Sensing)</span> <span>2025</span></a></li>
+            <li><a href="https://doi.org/10.1002/saj2.70008" target="_blank" rel="noopener"><span>Biochar, residues & manure effects on GHG emissions (SSSAJ)</span> <span>2025</span></a></li>
+            <li><a href="https://doi.org/10.1002/agj2.21735" target="_blank" rel="noopener"><span>Cover crops in organic cotton & GHG emissions (Agronomy J.)</span> <span>2024</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="twocol">
+        <div class="card">
+          <h2>Contact</h2>
+          <p class="muted">This form opens your email client. For quicker responses, email me directly.</p>
+          <form id="contact-form" action="#">
+            <label class="sr-only" for="name">Name</label>
+            <input id="name" name="name" placeholder="Your name" required />
+            <label class="sr-only" for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="Email" required />
+            <label class="sr-only" for="message">Message</label>
+            <textarea id="message" name="message" placeholder="What’s up?" required></textarea>
+            <button class="btn" type="submit">Send message</button>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Elsewhere</h2>
+          <ul class="list">
+            <li><a href="mailto:smsalehin@tamu.edu">Email <span>smsalehin@tamu.edu</span></a></li>
+            <li><a href="tel:+15753398087">Phone <span>+1‑575‑339‑8087</span></a></li>
+            <li><a href="CV_SS.pdf">CV <span>PDF</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <small>© <span id="year">2025</span> SK Musfiq Us Salehin. All rights reserved.</small>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.getElementById('theme-toggle');
+    const KEY = 'theme-preference';
+    const getPref = () => localStorage.getItem(KEY);
+    const apply = (mode) => {
+      if(mode === 'light'){
+        document.documentElement.style.setProperty('--bg', '#ffffff');
+        document.documentElement.style.setProperty('--panel', '#f8fafc');
+        document.documentElement.style.setProperty('--text', '#0f172a');
+        document.documentElement.style.setProperty('--muted', '#475569');
+      } else {
+        document.documentElement.style.setProperty('--bg', '#0b0f19');
+        document.documentElement.style.setProperty('--panel', '#111827');
+        document.documentElement.style.setProperty('--text', '#e5e7eb');
+        document.documentElement.style.setProperty('--muted', '#94a3b8');
+      }
+    }
+    const init = () => {
+      const pref = getPref();
+      const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const mode = pref || (systemDark ? 'dark' : 'light');
+      apply(mode);
+      toggle.checked = mode === 'light' ? false : true;
+    }
+    toggle.addEventListener('change', () => {
+      const mode = toggle.checked ? 'dark' : 'light';
+      localStorage.setItem(KEY, mode);
+      apply(mode);
+    });
+    init();
+
+    // contact form mailto fallback
+    document.getElementById('contact-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const message = document.getElementById('message').value;
+      const mailto = `mailto:smsalehin@tamu.edu?subject=Hello%20from%20${encodeURIComponent(name)}&body=${encodeURIComponent(message + '\n\n' + email)}`;
+      window.location.href = mailto;
+    });
+  </script>
+</body>
+</html>
